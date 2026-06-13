@@ -1,0 +1,19 @@
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Built Extension Packages
+*.vsix
+
+# Node dependencies
+node_modules/
+
+# Test output & cache
+.vscode-test/
+.history/
+*.log
+
+# Workspace Profile Folder (don't commit downloaded portable profiles to source control)
+portable_profile/

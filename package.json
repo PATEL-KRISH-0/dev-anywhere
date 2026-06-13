@@ -1,0 +1,39 @@
+{
+  "name": "dev-anywhere",
+  "displayName": "⚡ DevAnywhere - Portable Profile Porter",
+  "description": "Download and manage VS Code profile files inside your workspace. Keep your development environments portable and sync them anywhere.",
+  "version": "1.0.0",
+  "publisher": "krish0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PATEL-KRISH-0/dev-anywhere.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "icon": "assets/icon.png",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "devAnywhere.openDashboard",
+        "title": "Open DevAnywhere Dashboard",
+        "category": "DevAnywhere",
+        "icon": "$(extensions)"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "devAnywhere.openDashboard"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+portable_profile/
+*.vsix
+node_modules/
